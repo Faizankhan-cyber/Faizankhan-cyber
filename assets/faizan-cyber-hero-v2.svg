@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Faizan Khan — Azure Security &amp; Cloud Engineering</title>
+  <desc id="heroDesc">Animated Zero-Trust Cloud Architecture banner for Faizan Khan highlighting Azure Infrastructure, Entra ID, Key Vault, VNet/NSG, and Terraform/Checkov.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#071327"/>
+      <stop offset="100%" stop-color="#0B1F3A"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F294A"/>
+      <stop offset="100%" stop-color="#06162B"/>
+    </linearGradient>
+    <radialGradient id="rightGlow" cx="76%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftGlow" cx="18%" cy="28%" r="38%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="0.9" fill="#38BDF8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas & Subtle Texture -->
+  <rect width="1200" height="380" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="380" rx="16" fill="url(#dotGrid)"/>
+  <rect width="1200" height="380" rx="16" fill="url(#rightGlow)"/>
+  <rect width="1200" height="380" rx="16" fill="url(#leftGlow)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="15" fill="none" stroke="#1E3A5F" stroke-width="1.4"/>
+
+  <!-- Subtle Bottom Accent Bar -->
+  <rect x="48" y="352" width="520" height="2" rx="1" fill="url(#accentLine)" opacity="0.85">
+    <animate attributeName="opacity" values="0.45;0.95;0.45" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- ========================================================= -->
+  <!-- LEFT COLUMN: IDENTITY, TERMINAL POSTURE & CREDENTIALS     -->
+  <!-- ========================================================= -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif">
+
+    <!-- Top Status Pill -->
+    <rect x="48" y="34" width="322" height="26" rx="13" fill="#071B30" stroke="#0EA5E9" stroke-opacity="0.65" stroke-width="1.1"/>
+    <circle cx="65" cy="47" r="3.8" fill="#10B981"/>
+    <circle cx="65" cy="47" r="3.8" fill="none" stroke="#34D399" stroke-width="1.4">
+      <animate attributeName="r" values="3.8;9.5" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="78" y="51" fill="#7DD3FC" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">CLOUD INFRASTRUCTURE &#183; IAM &#183; APPSEC</text>
+
+    <!-- Name & Role -->
+    <text x="48" y="108" fill="url(#titleGrad)" font-size="52" font-weight="800" letter-spacing="-1.1">Faizan Khan</text>
+    <text x="48" y="138" fill="#38BDF8" font-size="16" font-weight="700" letter-spacing="1.6">AZURE SECURITY &#38; CLOUD ENGINEERING</text>
+    <text x="48" y="162" fill="#94A3B8" font-size="13.5" font-weight="500">BCA (Cloud &#38; Cyber) + Adv. Diploma &#183; Bengaluru, India</text>
+
+    <!-- Terminal Posture Console -->
+    <rect x="48" y="184" width="510" height="106" rx="10" fill="#040B17" fill-opacity="0.92" stroke="#1E3A5F" stroke-width="1.3"/>
+    <rect x="49" y="185" width="508" height="24" rx="9" fill="#0B192E"/>
+    <circle cx="65" cy="197" r="3.8" fill="#EF4444"/>
+    <circle cx="79" cy="197" r="3.8" fill="#F59E0B"/>
+    <circle cx="93" cy="197" r="3.8" fill="#10B981"/>
+    <text x="112" y="201" fill="#64748B" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5">azure-security // posture-check</text>
+
+    <g font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="11.5">
+      <text x="64" y="230" fill="#E2E8F0">
+        <tspan fill="#10B981">&#10003;</tspan> <tspan fill="#7DD3FC">identity  </tspan> entra-id &#183; rbac &#183; managed-identity
+        <animate attributeName="opacity" values="0.5;1;1;0.5" keyTimes="0;0.15;0.85;1" dur="6s" repeatCount="indefinite"/>
+      </text>
+      <text x="64" y="252" fill="#E2E8F0">
+        <tspan fill="#10B981">&#10003;</tspan> <tspan fill="#7DD3FC">network   </tspan> vnet-isolation &#183; nsg &#183; tls-nginx
+        <animate attributeName="opacity" values="0.5;0.5;1;1;0.5" keyTimes="0;0.25;0.4;0.85;1" dur="6s" repeatCount="indefinite"/>
+      </text>
+      <text x="64" y="274" fill="#E2E8F0">
+        <tspan fill="#10B981">&#10003;</tspan> <tspan fill="#7DD3FC">governance</tspan> key-vault &#183; azure-policy &#183; checkov
+        <animate attributeName="opacity" values="0.5;0.5;1;1;0.5" keyTimes="0;0.5;0.65;0.9;1" dur="6s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- Bottom Credential & Stack Pills -->
+    <g transform="translate(48, 306)">
+      <rect x="0" y="0" width="144" height="28" rx="6" fill="#062E26" stroke="#10B981" stroke-width="1.2"/>
+      <text x="72" y="18" text-anchor="middle" fill="#6EE7B7" font-size="10.5" font-weight="700" letter-spacing="0.6">SC-900 CERTIFIED</text>
+
+      <rect x="154" y="0" width="168" height="28" rx="6" fill="#0C2540" stroke="#0284C7" stroke-width="1.2"/>
+      <text x="238" y="18" text-anchor="middle" fill="#7DD3FC" font-size="10.5" font-weight="700" letter-spacing="0.6">NEXT: GH-900 &#183; AZ-900</text>
+
+      <rect x="332" y="0" width="178" height="28" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+      <text x="421" y="18" text-anchor="middle" fill="#C7D2FE" font-size="10.5" font-weight="700" letter-spacing="0.6">TERRAFORM &#183; PYTHON &#183; TS</text>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- RIGHT COLUMN: CLEAN ZERO-TRUST ARCHITECTURE TOPOLOGY      -->
+  <!-- ========================================================= -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif">
+
+    <!-- Curved Connection Paths to Core (890, 190) -->
+    <path d="M 760 92 C 815 92, 835 135, 862 165" fill="none" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.65"/>
+    <path d="M 1020 92 C 965 92, 945 135, 918 165" fill="none" stroke="#10B981" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.65"/>
+    <path d="M 760 288 C 815 288, 835 245, 862 215" fill="none" stroke="#3B82F6" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.65"/>
+    <path d="M 1020 288 C 965 288, 945 245, 918 215" fill="none" stroke="#8B5CF6" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.65"/>
+
+    <!-- Animated Data Packets -->
+    <circle r="3.8" fill="#38BDF8">
+      <animateMotion path="M 760 92 C 815 92, 835 135, 862 165" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.8" fill="#34D399">
+      <animateMotion path="M 1020 92 C 965 92, 945 135, 918 165" dur="2.9s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.8" fill="#60A5FA">
+      <animateMotion path="M 760 288 C 815 288, 835 245, 862 215" dur="3.1s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.8" fill="#C4B5FD">
+      <animateMotion path="M 1020 288 C 965 288, 945 245, 918 215" dur="3.3s" begin="1.3s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Orbital Perimeter Rings around (890, 190) -->
+    <circle cx="890" cy="190" r="108" fill="none" stroke="#1E3A5F" stroke-width="1.1"/>
+    <circle cx="890" cy="190" r="108" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="24 16 6 16" opacity="0.7">
+      <animateTransform attributeName="transform" type="rotate" from="0 890 190" to="360 890 190" dur="26s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="890" cy="190" r="80" fill="none" stroke="#10B981" stroke-width="1.4" stroke-dasharray="32 20" opacity="0.55">
+      <animateTransform attributeName="transform" type="rotate" from="360 890 190" to="0 890 190" dur="18s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Central Zero-Trust Hexagon Core -->
+    <polygon points="890,138 935,164 935,216 890,242 845,216 845,164" fill="url(#shieldFill)" stroke="#38BDF8" stroke-width="2">
+      <animate attributeName="stroke" values="#38BDF8;#10B981;#38BDF8" dur="4.5s" repeatCount="indefinite"/>
+    </polygon>
+    <path d="M 890 157 L 910 166 V 185 C 910 199 890 209 890 209 C 890 209 870 199 870 185 V 166 Z" fill="#0B2444" stroke="#7DD3FC" stroke-width="1.5"/>
+    <rect x="884" y="179" width="12" height="10" rx="2" fill="#38BDF8"/>
+    <path d="M 886.5 179 V 175 A 3.5 3.5 0 0 1 893.5 175 V 179" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="890" y="227" text-anchor="middle" fill="#E0F2FE" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="700" letter-spacing="1">ZERO TRUST</text>
+
+    <!-- Node 1 (Top-Left): Entra ID & RBAC -->
+    <g transform="translate(612, 58)">
+      <rect x="0" y="0" width="152" height="64" rx="10" fill="#07162B" stroke="#0284C7" stroke-width="1.4"/>
+      <circle cx="25" cy="32" r="13" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.1"/>
+      <circle cx="25" cy="28" r="3.8" fill="none" stroke="#7DD3FC" stroke-width="1.4"/>
+      <path d="M 18.5 38 C 18.5 34.5 31.5 34.5 31.5 38" fill="none" stroke="#7DD3FC" stroke-width="1.4"/>
+      <text x="46" y="27" fill="#F8FAFC" font-size="12" font-weight="700">Entra ID</text>
+      <text x="46" y="42" fill="#7DD3FC" font-family="Consolas, monospace" font-size="9.5">Azure RBAC</text>
+      <text x="46" y="54" fill="#64748B" font-size="9">Least Privilege</text>
+    </g>
+
+    <!-- Node 2 (Top-Right): Key Vault & MI -->
+    <g transform="translate(1016, 58)">
+      <rect x="0" y="0" width="152" height="64" rx="10" fill="#07162B" stroke="#10B981" stroke-width="1.4"/>
+      <circle cx="25" cy="32" r="13" fill="#062E26" stroke="#34D399" stroke-width="1.1"/>
+      <circle cx="23" cy="30" r="3.8" fill="none" stroke="#6EE7B7" stroke-width="1.4"/>
+      <path d="M 26 33 L 31 38 M 28.5 35.5 L 31 33.5" fill="none" stroke="#6EE7B7" stroke-width="1.4"/>
+      <text x="46" y="27" fill="#F8FAFC" font-size="12" font-weight="700">Key Vault</text>
+      <text x="46" y="42" fill="#6EE7B7" font-family="Consolas, monospace" font-size="9.5">Managed ID</text>
+      <text x="46" y="54" fill="#64748B" font-size="9">Zero Static Keys</text>
+    </g>
+
+    <!-- Node 3 (Bottom-Left): VNet & NSG -->
+    <g transform="translate(612, 258)">
+      <rect x="0" y="0" width="152" height="64" rx="10" fill="#07162B" stroke="#3B82F6" stroke-width="1.4"/>
+      <circle cx="25" cy="32" r="13" fill="#172554" stroke="#60A5FA" stroke-width="1.1"/>
+      <rect x="18.5" y="25.5" width="13" height="13" rx="2" fill="none" stroke="#93C5FD" stroke-width="1.4"/>
+      <line x1="18.5" y1="32" x2="31.5" y2="32" stroke="#93C5FD" stroke-width="1.1"/>
+      <text x="46" y="27" fill="#F8FAFC" font-size="12" font-weight="700">VNet &#38; NSG</text>
+      <text x="46" y="42" fill="#93C5FD" font-family="Consolas, monospace" font-size="9.5">Ubuntu &#183; Nginx</text>
+      <text x="46" y="54" fill="#64748B" font-size="9">Subnet Isolation</text>
+    </g>
+
+    <!-- Node 4 (Bottom-Right): Terraform & Policy -->
+    <g transform="translate(1016, 258)">
+      <rect x="0" y="0" width="152" height="64" rx="10" fill="#07162B" stroke="#8B5CF6" stroke-width="1.4"/>
+      <circle cx="25" cy="32" r="13" fill="#2E1065" stroke="#A78BFA" stroke-width="1.1"/>
+      <path d="M 20.5 28 L 16.5 32 L 20.5 36 M 29.5 28 L 33.5 32 L 29.5 36 M 26.5 26.5 L 23.5 37.5" fill="none" stroke="#DDD6FE" stroke-width="1.3"/>
+      <text x="46" y="27" fill="#F8FAFC" font-size="12" font-weight="700">Terraform</text>
+      <text x="46" y="42" fill="#C4B5FD" font-family="Consolas, monospace" font-size="9.5">Checkov &#183; Policy</text>
+      <text x="46" y="54" fill="#64748B" font-size="9">IaC Guardrails</text>
+    </g>
+
+  </g>
+</svg>
