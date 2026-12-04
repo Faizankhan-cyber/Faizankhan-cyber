@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/faizan-cyber-hero.svg" width="100%" alt="Faizan Khan — Azure Cloud Infrastructure, IAM, and Cloud Security" />
+<img src="./assets/faizan-cyber-hero-v2.svg" width="100%" alt="Faizan Khan — Azure Security & Cloud Engineering" />
 
 <br/><br/>
 
