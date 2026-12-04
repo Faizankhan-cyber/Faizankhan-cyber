@@ -278,7 +278,7 @@ AI-assisted digital fraud and phishing triage web application developed with Tea
 </td>
 <td width="28%" align="center" valign="middle">
 
-<img src="https://img.shields.io/badge/IN_PROGRESS-BA812B?style=for-the-badge" alt="In Progress" />
+<img src="https://img.shields.io/badge/IN_PROGRESS-BA812B?style=for-the-badge" alt="In Progress after GH 900" />
 
 </td>
 </tr>
