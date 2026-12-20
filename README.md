@@ -10,7 +10,8 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/MICROSOFT_CERTIFIED-SC--900-10B981?style=flat-square&logo=microsoft&logoColor=white" alt="SC-900 Certified" />
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/FaizanKhanKhaleel-1618/40E9FFCA8136FE18?sharingId=8E452CCC72BB601C"><img src="https://img.shields.io/badge/MICROSOFT_CERTIFIED-AZ--900-10B981?style=flat-square&logo=microsoft&logoColor=white" alt="AZ-900 Certified" /></a>
+<a href="https://learn.microsoft.com/en-us/users/faizankhankhaleel-1618/credentials/69f9fef53535b00b"><img src="https://img.shields.io/badge/MICROSOFT_CERTIFIED-SC--900-10B981?style=flat-square&logo=microsoft&logoColor=white" alt="SC-900 Certified" /></a>
 <img src="https://img.shields.io/badge/FOCUS-AZURE_CLOUD_SECURITY-0878C9?style=flat-square" alt="Focus: Azure Cloud Security" />
 <img src="https://img.shields.io/badge/CORE-IDENTITY_%26_GOVERNANCE-168C83?style=flat-square" alt="Core: Identity and Governance" />
 <img src="https://img.shields.io/badge/LOCATION-BENGALURU,_INDIA-455A70?style=flat-square" alt="Based in Bengaluru, India" />
@@ -203,13 +204,26 @@ Cybersecurity awareness and fraud triage web application developed with **Team C
 <tr>
 <td width="72%" valign="middle">
 
-**Microsoft Certified: Security, Compliance, and Identity Fundamentals**  
-`SC-900` · Microsoft
+**Microsoft Certified: Azure Fundamentals**  
+`AZ-900` · Microsoft · [Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/FaizanKhanKhaleel-1618/40E9FFCA8136FE18?sharingId=8E452CCC72BB601C)
 
 </td>
 <td width="28%" align="center" valign="middle">
 
-<img src="https://img.shields.io/badge/PASSED-16845B?style=for-the-badge&logo=microsoft&logoColor=white" alt="Passed" />
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/FaizanKhanKhaleel-1618/40E9FFCA8136FE18?sharingId=8E452CCC72BB601C"><img src="https://img.shields.io/badge/PASSED-16845B?style=for-the-badge&logo=microsoft&logoColor=white" alt="Passed" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="72%" valign="middle">
+
+**Microsoft Certified: Security, Compliance, and Identity Fundamentals**  
+`SC-900` · Microsoft · [Verify Credential](https://learn.microsoft.com/en-us/users/faizankhankhaleel-1618/credentials/69f9fef53535b00b)
+
+</td>
+<td width="28%" align="center" valign="middle">
+
+<a href="https://learn.microsoft.com/en-us/users/faizankhankhaleel-1618/credentials/69f9fef53535b00b"><img src="https://img.shields.io/badge/PASSED-16845B?style=for-the-badge&logo=microsoft&logoColor=white" alt="Passed" /></a>
 
 </td>
 </tr>
@@ -223,19 +237,6 @@ Cybersecurity awareness and fraud triage web application developed with **Team C
 <td width="28%" align="center" valign="middle">
 
 <img src="https://img.shields.io/badge/IN_PROGRESS-BA812B?style=for-the-badge" alt="In Progress" />
-
-</td>
-</tr>
-<tr>
-<td width="72%" valign="middle">
-
-**Microsoft Certified: Azure Fundamentals** *(DataCamp course completed)*  
-`AZ-900` · Microsoft
-
-</td>
-<td width="28%" align="center" valign="middle">
-
-<img src="https://img.shields.io/badge/IN_PROGRESS-BA812B?style=for-the-badge" alt="In Progress after GH 900" />
 
 </td>
 </tr>
@@ -266,7 +267,7 @@ Cybersecurity awareness and fraud triage web application developed with **Team C
 <summary><strong>📌 Next Engineering & Certification Milestones (Click to expand)</strong></summary>
 <br/>
 
-- **Certifications:** Complete **GH-900** and **AZ-900** exams, then progress into **AZ-104** administration labs.
+- **Certifications:** Complete **GH-900** exam, then progress into **AZ-104** administration labs.
 - **Togetherly Azure Platform V3:** Rebuild the V1/V2 baseline declaratively with **Azure Bicep**, passwordless **GitHub Actions OIDC**, Azure Monitor/Log Analytics, and backup/patching runbooks.
 - **Togetherly Azure Platform V4:** Add **Microsoft Sentinel**, KQL detection rules, and incident investigation playbooks.
 
@@ -282,6 +283,6 @@ Cybersecurity awareness and fraud triage web application developed with **Team C
 
 <br/>
 
-<a href="https://faizankhank.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/faizan-khan-khaleel">LinkedIn</a> · <a href="mailto:faizankhanex@gmail.com">faizankhanex@gmail.com</a>
+<a href="https://faizankhank.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/faizan-khan-khaleel">LinkedIn</a> · <a href="mailto:faizankhanex@gmail.com">Email</a>
 
 </div>
