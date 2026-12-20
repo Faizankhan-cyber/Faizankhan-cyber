@@ -102,7 +102,7 @@ Hands-on IAM and Infrastructure-as-Code lab built around repeatable identity pro
 <p>
 <img src="https://img.shields.io/badge/ENTRA_ID-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Entra ID" />
 <img src="https://img.shields.io/badge/TERRAFORM-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-<img src="https://img.shields.io/badge/CHECKOV-111827?style=flat-square" alt="Checkov" />
+<img src="https://img.shields.io/badge/CHECKOV-111827?style=flat-square&logo=checkov&logoColor=white" alt="Checkov" />
 </p>
 
 <a href="https://github.com/Faizankhan-cyber/microsoft-entra-id-azure-rbac-standalone"><img src="https://img.shields.io/badge/VIEW_LAB_%26_TERRAFORM-0F172A?style=flat-square&logo=github&logoColor=white" alt="View Repo" /></a>
@@ -230,8 +230,8 @@ Cybersecurity awareness and fraud triage web application developed with **Team C
 <tr>
 <td width="72%" valign="middle">
 
-**GitHub Foundations Certification** *(DataCamp course completed)*  
-`GH-900` · GitHub / Microsoft
+**Microsoft Certified: Azure Administrator Associate**  
+`AZ-104` · Microsoft
 
 </td>
 <td width="28%" align="center" valign="middle">
@@ -243,8 +243,8 @@ Cybersecurity awareness and fraud triage web application developed with **Team C
 <tr>
 <td width="72%" valign="middle">
 
-**Microsoft Certified: Azure Administrator Associate**  
-`AZ-104` · Microsoft
+**GitHub Foundations Certification** *(DataCamp course completed)*  
+`GH-900` · GitHub / Microsoft
 
 </td>
 <td width="28%" align="center" valign="middle">
@@ -267,7 +267,7 @@ Cybersecurity awareness and fraud triage web application developed with **Team C
 <summary><strong>📌 Next Engineering & Certification Milestones (Click to expand)</strong></summary>
 <br/>
 
-- **Certifications:** Complete **GH-900** exam, then progress into **AZ-104** administration labs.
+- **Certifications:** Complete **AZ-104** administration labs & exam, with **GH-900** planned next.
 - **Togetherly Azure Platform V3:** Rebuild the V1/V2 baseline declaratively with **Azure Bicep**, passwordless **GitHub Actions OIDC**, Azure Monitor/Log Analytics, and backup/patching runbooks.
 - **Togetherly Azure Platform V4:** Add **Microsoft Sentinel**, KQL detection rules, and incident investigation playbooks.
 
