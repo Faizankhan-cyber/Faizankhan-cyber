@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/faizan-cyber-hero-v2.svg" width="100%" alt="Faizan Khan — Azure Security & Cloud Engineering" />
+<img src="./assets/faizan-animated-banner.svg" width="100%" alt="Faizan Khan — Cloud Infrastructure & Security Builder | Azure · Entra ID · Zero Trust" />
 
 <br/><br/>
 

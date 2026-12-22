@@ -1,0 +1,526 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Faizan Khan — Cloud Infrastructure &amp; Security Builder</title>
+  <desc id="bannerDesc">Animated Zero Trust Cloud Security Blueprint banner for Faizan Khan featuring Azure certifications (AZ-900, SC-900, AZ-104 in progress, GH-900 next), live posture audit log, interactive Zero Trust architecture topology with radar sweep and blocked threat simulation, and scrolling technology ticker.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: Consolas, SFMono-Regular, Menlo, monospace; }
+
+      /* Blinking cursor */
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor-blink { opacity: 1; animation: cursorBlink 1s step-end infinite; }
+
+      /* Gentle node bobbing */
+      @keyframes nodeBob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+      .bob-1 { transform-box: fill-box; transform-origin: center; animation: nodeBob 4.2s ease-in-out infinite; }
+      .bob-2 { transform-box: fill-box; transform-origin: center; animation: nodeBob 4.6s ease-in-out -0.8s infinite; }
+      .bob-3 { transform-box: fill-box; transform-origin: center; animation: nodeBob 4.4s ease-in-out -1.6s infinite; }
+      .bob-4 { transform-box: fill-box; transform-origin: center; animation: nodeBob 4.8s ease-in-out -2.4s infinite; }
+      .bob-5 { transform-box: fill-box; transform-origin: center; animation: nodeBob 4.3s ease-in-out -3.1s infinite; }
+      .bob-6 { transform-box: fill-box; transform-origin: center; animation: nodeBob 4.7s ease-in-out -3.9s infinite; }
+
+      /* Connector dashed flow */
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .conn-flow { animation: dashFlow 1.8s linear infinite; }
+
+      /* Status dot pulse */
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .dot-pulse { opacity: 1; animation: dotPulse 2s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+
+    <!-- Canvas & ambient gradients -->
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="52%" stop-color="#071122"/>
+      <stop offset="100%" stop-color="#0A1A33"/>
+    </linearGradient>
+
+    <radialGradient id="ambientSky" cx="76%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ambientEmerald" cx="14%" cy="18%" r="38%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#10B981" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="scanlineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.075"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Grid pattern with radial edge fade mask -->
+    <pattern id="bpGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.65"/>
+    </pattern>
+    <radialGradient id="gridFadeGrad" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="400" fill="url(#gridFadeGrad)"/>
+    </mask>
+
+    <!-- Hero name gradient + shimmer overlay gradient -->
+    <linearGradient id="heroNameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="nameShimmerGrad" x1="0%" y1="0%" x2="100%" y2="15%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="44%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="56%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-500 0" to="700 0" dur="4.2s" begin="2.1s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Radar sweep gradient -->
+    <linearGradient id="radarSweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ticker edge fades -->
+    <linearGradient id="tickerFadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050E1D" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#050E1D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tickerFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050E1D" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050E1D" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Clip paths -->
+    <clipPath id="canvasClip">
+      <rect x="0" y="0" width="1200" height="400" rx="16"/>
+    </clipPath>
+    <clipPath id="innerClip">
+      <rect x="1" y="1" width="1198" height="398" rx="15"/>
+    </clipPath>
+    <clipPath id="terminalTypeClip">
+      <rect x="106" y="29" width="144" height="30">
+        <animate attributeName="width" calcMode="discrete" values="0;6.5;13;19.5;26;32.5;39;45.5;52;58.5;65;71.5;78;84.5;91;97.5;104;110.5;117;123.5;130;136.5;144" dur="1.2s" begin="0.1s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="nameRevealClip">
+      <rect x="48" y="64" width="440" height="74">
+        <animate attributeName="width" from="0" to="440" dur="1.0s" begin="0.9s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="topologyClip">
+      <rect x="617" y="64" width="546" height="279" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- ========================================================= -->
+  <!-- BACKGROUND LAYER                                          -->
+  <!-- ========================================================= -->
+  <g clip-path="url(#canvasClip)">
+    <rect width="1200" height="400" fill="url(#canvasBg)"/>
+    <rect width="1200" height="400" fill="url(#bpGrid)" mask="url(#gridMask)"/>
+    <rect width="1200" height="400" fill="url(#ambientSky)"/>
+    <rect width="1200" height="400" fill="url(#ambientEmerald)"/>
+
+    <!-- Ambient rising particles (12 staggered) -->
+    <g>
+      <circle cx="95" cy="340" r="1.6" fill="#38BDF8" opacity="0">
+        <animate attributeName="cy" values="350;45" dur="9.5s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0.55;0" keyTimes="0;0.15;0.82;1" dur="9.5s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="195" cy="350" r="1.3" fill="#10B981" opacity="0">
+        <animate attributeName="cy" values="355;60" dur="11s" begin="-3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.15;0.82;1" dur="11s" begin="-3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="310" cy="340" r="1.8" fill="#7DD3FC" opacity="0">
+        <animate attributeName="cy" values="348;40" dur="8.8s" begin="-5.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.82;1" dur="8.8s" begin="-5.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="420" cy="350" r="1.4" fill="#8B5CF6" opacity="0">
+        <animate attributeName="cy" values="352;70" dur="10.4s" begin="-1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.15;0.82;1" dur="10.4s" begin="-1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="530" cy="345" r="1.6" fill="#34D399" opacity="0">
+        <animate attributeName="cy" values="350;55" dur="9.2s" begin="-6.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.82;1" dur="9.2s" begin="-6.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="602" cy="345" r="1.3" fill="#38BDF8" opacity="0">
+        <animate attributeName="cy" values="355;35" dur="12s" begin="-4.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.4;0.4;0" keyTimes="0;0.15;0.82;1" dur="12s" begin="-4.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="670" cy="340" r="1.5" fill="#7DD3FC" opacity="0">
+        <animate attributeName="cy" values="345;75" dur="9.8s" begin="-2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.4;0.4;0" keyTimes="0;0.15;0.82;1" dur="9.8s" begin="-2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="785" cy="340" r="1.4" fill="#10B981" opacity="0">
+        <animate attributeName="cy" values="342;72" dur="10.6s" begin="-7.3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.82;1" dur="10.6s" begin="-7.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="890" cy="340" r="1.7" fill="#38BDF8" opacity="0">
+        <animate attributeName="cy" values="340;70" dur="8.6s" begin="-0.9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.4;0.4;0" keyTimes="0;0.15;0.82;1" dur="8.6s" begin="-0.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="995" cy="340" r="1.3" fill="#C4B5FD" opacity="0">
+        <animate attributeName="cy" values="344;74" dur="11.2s" begin="-5.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.82;1" dur="11.2s" begin="-5.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1105" cy="340" r="1.6" fill="#34D399" opacity="0">
+        <animate attributeName="cy" values="345;68" dur="9.4s" begin="-3.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.82;1" dur="9.4s" begin="-3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1174" cy="345" r="1.4" fill="#38BDF8" opacity="0">
+        <animate attributeName="cy" values="352;42" dur="10s" begin="-8.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.82;1" dur="10s" begin="-8.1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Soft horizontal scanline sweep (8s loop) -->
+    <rect x="0" y="-64" width="1200" height="64" fill="url(#scanlineGrad)">
+      <animate attributeName="y" values="-64;404" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Precision Corner Registration Brackets -->
+  <path d="M 16 30 V 16 H 30 M 1170 16 H 1184 V 30 M 16 346 V 354 H 28 M 1172 354 H 1184 V 346" fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.5"/>
+
+  <!-- ========================================================= -->
+  <!-- LEFT ZONE: IDENTITY, CERTS & LIVE POSTURE LOG             -->
+  <!-- ========================================================= -->
+  <g class="sans">
+
+    <!-- 1. Terminal Whoami Pill -->
+    <g>
+      <rect x="52" y="30" width="224" height="28" rx="7" fill="#061428" stroke="#1E3A5F" stroke-width="1.2"/>
+      <circle cx="68" cy="44" r="3.4" fill="#F43F5E"/>
+      <circle cx="80" cy="44" r="3.4" fill="#F59E0B"/>
+      <circle cx="92" cy="44" r="3.4" fill="#10B981"/>
+      <g clip-path="url(#terminalTypeClip)">
+        <text x="106" y="48" class="mono" font-size="11.5" font-weight="600"><tspan fill="#34D399">faizan@azure</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#CBD5E1">$ whoami</tspan></text>
+      </g>
+      <rect x="250" y="37.5" width="6.5" height="13" rx="1" fill="#38BDF8" class="cursor-blink">
+        <animate attributeName="x" calcMode="discrete" values="106;112.5;119;125.5;132;138.5;145;151.5;158;164.5;171;177.5;184;190.5;197;203.5;210;216.5;223;229.5;236;242.5;250" dur="1.2s" begin="0.1s" fill="freeze"/>
+        <animate attributeName="opacity" calcMode="discrete" values="1;0" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- 2. Main Name with Reveal & Looping Shimmer -->
+    <g clip-path="url(#nameRevealClip)">
+      <text x="52" y="122" fill="url(#heroNameGrad)" font-size="58" font-weight="800" letter-spacing="-1.2">Faizan Khan</text>
+      <text x="52" y="122" fill="url(#nameShimmerGrad)" font-size="58" font-weight="800" letter-spacing="-1.2">Faizan Khan</text>
+    </g>
+
+    <!-- 3. Rotating Role Headline (9s loop) -->
+    <g font-size="18.5" font-weight="700" letter-spacing="0.3" fill="#38BDF8">
+      <text x="52" y="158" opacity="1">
+        Cloud Infrastructure &amp; Security Builder
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.29;0.34;1" dur="9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="165;158;158;153;153" keyTimes="0;0.05;0.29;0.34;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+      <text x="52" y="158" opacity="0">
+        Azure &#183; Entra ID &#183; Zero Trust IAM
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.38;0.62;0.67;1" dur="9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="165;165;158;158;153;153" keyTimes="0;0.33;0.38;0.62;0.67;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+      <text x="52" y="158" opacity="0">
+        Terraform &#183; Python &#183; IaC Guardrails
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.71;0.95;1" dur="9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="165;165;158;158;153" keyTimes="0;0.66;0.71;0.95;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- 4. Education Summary -->
+    <text x="52" y="188" fill="#CBD5E1" font-size="12.5" font-weight="500">BCA (Cloud &amp; Cyber) &#183; Adv. Diploma in Cloud Architecture &amp; Cybersecurity</text>
+
+    <!-- 5. Certification Chips Row -->
+    <g class="mono" font-size="10.5" font-weight="700">
+      <!-- AZ-900 PASSED -->
+      <rect x="52" y="206" width="90" height="26" rx="6" fill="#06241F" stroke="#10B981" stroke-width="1.2"/>
+      <path d="M 63 219.5 L 66.8 223 L 73.5 215" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="82" y="222.8" fill="#6EE7B7">AZ-900</text>
+
+      <!-- SC-900 PASSED -->
+      <rect x="150" y="206" width="90" height="26" rx="6" fill="#06241F" stroke="#10B981" stroke-width="1.2"/>
+      <path d="M 161 219.5 L 164.8 223 L 171.5 215" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="180" y="222.8" fill="#6EE7B7">SC-900</text>
+
+      <!-- AZ-104 IN PROGRESS -->
+      <rect x="248" y="206" width="184" height="26" rx="6" fill="#231706" stroke="#F59E0B" stroke-width="1.2"/>
+      <circle cx="263" cy="219" r="3.4" fill="#F59E0B"/>
+      <circle cx="263" cy="219" r="3.4" fill="none" stroke="#FCD34D" stroke-width="1.2">
+        <animate attributeName="r" values="3.4;8" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="275" y="222.8" fill="#FCD34D">AZ-104 &#183; IN PROGRESS</text>
+
+      <!-- GH-900 NEXT -->
+      <rect x="440" y="206" width="118" height="26" rx="6" fill="#0B172A" stroke="#475569" stroke-width="1.2"/>
+      <text x="499" y="222.8" text-anchor="middle" fill="#94A3B8">GH-900 &#183; NEXT</text>
+    </g>
+
+    <!-- 6. Live Posture Audit Log Card -->
+    <g>
+      <rect x="52" y="250" width="538" height="94" rx="10" fill="#050E1D" fill-opacity="0.92" stroke="#1E3A5F" stroke-width="1.2"/>
+      <text x="66" y="267" class="mono" fill="#64748B" font-size="9.5" font-weight="700" letter-spacing="1.2">POSTURE.LOG</text>
+      <circle cx="513" cy="263.5" r="2.8" fill="#10B981" class="dot-pulse">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="522" y="267" class="mono" fill="#6EE7B7" font-size="9" font-weight="700" letter-spacing="0.8">VERIFIED</text>
+      <line x1="52" y1="275" x2="590" y2="275" stroke="#1E3A5F" stroke-width="0.9"/>
+
+      <g class="mono" font-size="10.8">
+        <text y="294" opacity="1">
+          <tspan x="66" fill="#34D399" font-weight="700">[ OK ]</tspan>
+          <tspan x="122" fill="#CBD5E1">rbac.least_privilege</tspan>
+          <tspan x="344" fill="#7DD3FC">scope=resource_group</tspan>
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.04;0.10;0.91;0.96;1" dur="9s" repeatCount="indefinite"/>
+        </text>
+        <text y="313" opacity="1">
+          <tspan x="66" fill="#34D399" font-weight="700">[ OK ]</tspan>
+          <tspan x="122" fill="#CBD5E1">keyvault.secret_access</tspan>
+          <tspan x="344" fill="#6EE7B7">auth=managed_identity</tspan>
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.26;0.32;0.91;0.96;1" dur="9s" repeatCount="indefinite"/>
+        </text>
+        <text y="332" opacity="1">
+          <tspan x="66" fill="#FB7185" font-weight="700">[DENY]</tspan>
+          <tspan x="122" fill="#CBD5E1">nsg.inbound 0.0.0.0/0:3389</tspan>
+          <tspan x="344" fill="#F43F5E" font-weight="700">&#8594; blocked</tspan>
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.56;0.91;0.96;1" dur="9s" repeatCount="indefinite"/>
+        </text>
+      </g>
+    </g>
+
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- RIGHT ZONE: ZERO TRUST ARCHITECTURE TOPOLOGY              -->
+  <!-- ========================================================= -->
+  <g class="sans">
+    <!-- Topology Panel Frame -->
+    <rect x="616" y="28" width="548" height="316" rx="14" fill="#050E1D" fill-opacity="0.88" stroke="#1E3A5F" stroke-width="1.3"/>
+    <path d="M 630 29 H 1150 A 13 13 0 0 1 1163 42 V 62 H 617 V 42 A 13 13 0 0 1 630 29 Z" fill="#09162B"/>
+    <line x1="616" y1="62" x2="1164" y2="62" stroke="#1E3A5F" stroke-width="1"/>
+
+    <!-- Panel Header -->
+    <text x="634" y="49" class="mono" fill="#7DD3FC" font-size="10.8" font-weight="700" letter-spacing="1.1">ZERO TRUST // TOPOLOGY</text>
+    <rect x="1072" y="36" width="76" height="19" rx="9.5" fill="#062E26" stroke="#10B981" stroke-width="1"/>
+    <circle cx="1084" cy="45.5" r="3" fill="#10B981" class="dot-pulse">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1094" y="49" class="mono" fill="#6EE7B7" font-size="9.5" font-weight="700">SECURE</text>
+
+    <!-- Clipped Topology Body -->
+    <g clip-path="url(#topologyClip)">
+
+      <!-- Subtle orbital guide ellipse -->
+      <ellipse cx="890" cy="204" rx="194" ry="104" fill="none" stroke="#1E3A5F" stroke-width="0.9" stroke-dasharray="4 6" opacity="0.5"/>
+
+      <!-- Hub -> Node Connectors (base + animated dashed overlay) -->
+      <g fill="none">
+        <!-- 1. Hub -> Entra ID (726, 108) -->
+        <line x1="890" y1="204" x2="726" y2="108" stroke="#1E3A5F" stroke-width="1.4" opacity="0.6"/>
+        <line x1="890" y1="204" x2="726" y2="108" stroke="#38BDF8" stroke-width="1.3" stroke-dasharray="5 9" opacity="0.7" class="conn-flow"/>
+
+        <!-- 2. Hub -> Azure RBAC (1054, 108) -->
+        <line x1="890" y1="204" x2="1054" y2="108" stroke="#1E3A5F" stroke-width="1.4" opacity="0.6"/>
+        <line x1="890" y1="204" x2="1054" y2="108" stroke="#38BDF8" stroke-width="1.3" stroke-dasharray="5 9" opacity="0.7" class="conn-flow"/>
+
+        <!-- 3. Hub -> Key Vault (692, 204) -->
+        <line x1="890" y1="204" x2="692" y2="204" stroke="#1E3A5F" stroke-width="1.4" opacity="0.6"/>
+        <line x1="890" y1="204" x2="692" y2="204" stroke="#10B981" stroke-width="1.3" stroke-dasharray="5 9" opacity="0.7" class="conn-flow"/>
+
+        <!-- 4. Hub -> VNet / NSG (1088, 204) -->
+        <line x1="890" y1="204" x2="1088" y2="204" stroke="#1E3A5F" stroke-width="1.4" opacity="0.6"/>
+        <line x1="890" y1="204" x2="1088" y2="204" stroke="#3B82F6" stroke-width="1.3" stroke-dasharray="5 9" opacity="0.7" class="conn-flow"/>
+
+        <!-- 5. Hub -> Azure Policy (726, 300) -->
+        <line x1="890" y1="204" x2="726" y2="300" stroke="#1E3A5F" stroke-width="1.4" opacity="0.6"/>
+        <line x1="890" y1="204" x2="726" y2="300" stroke="#14B8A6" stroke-width="1.3" stroke-dasharray="5 9" opacity="0.7" class="conn-flow"/>
+
+        <!-- 6. Hub -> Terraform (1054, 300) -->
+        <line x1="890" y1="204" x2="1054" y2="300" stroke="#1E3A5F" stroke-width="1.4" opacity="0.6"/>
+        <line x1="890" y1="204" x2="1054" y2="300" stroke="#8B5CF6" stroke-width="1.3" stroke-dasharray="5 9" opacity="0.7" class="conn-flow"/>
+      </g>
+
+      <!-- Traveling Authorized Signal Packets (SMIL animateMotion) -->
+      <g>
+        <circle r="3.2" fill="#7DD3FC">
+          <animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" path="M 890 204 L 726 108"/>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.6s" begin="0s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3.2" fill="#7DD3FC">
+          <animateMotion dur="2.8s" begin="-0.9s" repeatCount="indefinite" path="M 1054 108 L 890 204"/>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.8s" begin="-0.9s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3.2" fill="#34D399">
+          <animateMotion dur="2.5s" begin="-1.5s" repeatCount="indefinite" path="M 890 204 L 692 204"/>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.5s" begin="-1.5s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3.2" fill="#60A5FA">
+          <animateMotion dur="2.7s" begin="-0.4s" repeatCount="indefinite" path="M 1088 204 L 890 204"/>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.7s" begin="-0.4s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3.2" fill="#2DD4BF">
+          <animateMotion dur="2.9s" begin="-2.1s" repeatCount="indefinite" path="M 890 204 L 726 300"/>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.9s" begin="-2.1s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3.2" fill="#C4B5FD">
+          <animateMotion dur="2.6s" begin="-1.2s" repeatCount="indefinite" path="M 1054 300 L 890 204"/>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.6s" begin="-1.2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Threat Trajectory & Rose Packet (synchronized 6s SMIL loop) -->
+      <line x1="1164" y1="150" x2="951" y2="192" stroke="#F43F5E" stroke-width="1.3" stroke-dasharray="4 5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0.6;0;0" keyTimes="0;0.05;0.27;0.31;1" dur="6s" repeatCount="indefinite"/>
+      </line>
+      <g>
+        <circle r="7.5" fill="#F43F5E" opacity="0">
+          <animateMotion dur="6s" keyPoints="0;1;1" keyTimes="0;0.28;1" calcMode="linear" repeatCount="indefinite" path="M 1178 148 L 951 192"/>
+          <animate attributeName="opacity" values="0;0.32;0.32;0;0" keyTimes="0;0.04;0.27;0.29;1" dur="6s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3.8" fill="#FB7185" opacity="0">
+          <animateMotion dur="6s" keyPoints="0;1;1" keyTimes="0;0.28;1" calcMode="linear" repeatCount="indefinite" path="M 1178 148 L 951 192"/>
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.27;0.29;1" dur="6s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <!-- Impact burst ring at (951, 192) -->
+      <circle cx="951" cy="192" r="3" fill="none" stroke="#F43F5E" stroke-width="2" opacity="0">
+        <animate attributeName="r" values="3;3;18;18" keyTimes="0;0.28;0.39;1" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.27;0.29;0.39;1" dur="6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Central Zero Trust Hub (890, 204) -->
+      <g>
+        <circle cx="890" cy="204" r="61" fill="#061224" stroke="#1E3A5F" stroke-width="1.2"/>
+
+        <!-- Rotating Radar Sweep Wedge (6s) -->
+        <path d="M 890 204 L 890 146 A 58 58 0 0 1 940.2 175 Z" fill="url(#radarSweepGrad)">
+          <animateTransform attributeName="transform" type="rotate" from="0 890 204" to="360 890 204" dur="6s" repeatCount="indefinite"/>
+        </path>
+
+        <!-- Outer Rotating Dashed Ring (20s CW) -->
+        <circle cx="890" cy="204" r="59" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="18 10 6 10" opacity="0.8">
+          <animateTransform attributeName="transform" type="rotate" from="0 890 204" to="360 890 204" dur="20s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Inner Rotating Dashed Ring (14s CCW) -->
+        <circle cx="890" cy="204" r="46" fill="none" stroke="#10B981" stroke-width="1.6" stroke-dasharray="22 14" opacity="0.72">
+          <animateTransform attributeName="transform" type="rotate" from="360 890 204" to="0 890 204" dur="14s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Rose Threat Flash Ring (synchronized with 6s impact) -->
+        <circle cx="890" cy="204" r="61" fill="none" stroke="#F43F5E" stroke-width="2.6" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.27;0.30;0.45;1" dur="6s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Hub Inner Core -->
+        <circle cx="890" cy="204" r="36" fill="#07172D" stroke="#1E3A5F" stroke-width="1"/>
+        <!-- Shield Icon -->
+        <path d="M 890 176 L 905 182.5 V 196 C 905 207 890 214.5 890 214.5 C 890 214.5 875 207 875 196 V 182.5 Z" fill="#0A2342" stroke="#7DD3FC" stroke-width="1.5"/>
+        <!-- Checkmark inside Shield -->
+        <path d="M 883.8 196 L 888.3 200.5 L 897 190.8" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="890" y="228" text-anchor="middle" class="mono" fill="#E0F2FE" font-size="7.8" font-weight="700" letter-spacing="0.8">ZERO TRUST</text>
+      </g>
+
+      <!-- BLOCKED label near impact point (synchronized 6s SMIL loop) -->
+      <g opacity="0">
+        <rect x="948" y="149" width="66" height="19" rx="5" fill="#2A0914" stroke="#F43F5E" stroke-width="1.1"/>
+        <text x="981" y="161.8" text-anchor="middle" class="mono" fill="#FDA4AF" font-size="9" font-weight="700" letter-spacing="0.8">BLOCKED</text>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.27;0.31;0.72;0.80;1" dur="6s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- 6 Node Chips Around Hub -->
+      <!-- Node 1: Entra ID (Top-Left) -->
+      <g class="bob-1">
+        <rect x="668" y="91" width="116" height="34" rx="8" fill="#06172A" stroke="#0284C7" stroke-width="1.3"/>
+        <circle cx="685" cy="105" r="3.2" fill="none" stroke="#7DD3FC" stroke-width="1.3"/>
+        <path d="M 679.5 114 C 679.5 110.5 690.5 110.5 690.5 114" fill="none" stroke="#7DD3FC" stroke-width="1.3" stroke-linecap="round"/>
+        <text x="699" y="111.5" class="mono" fill="#7DD3FC" font-size="10.8" font-weight="700">Entra ID</text>
+      </g>
+
+      <!-- Node 2: Azure RBAC (Top-Right) -->
+      <g class="bob-2">
+        <rect x="996" y="91" width="122" height="34" rx="8" fill="#06172A" stroke="#0284C7" stroke-width="1.3"/>
+        <circle cx="1012" cy="108" r="3.5" fill="none" stroke="#7DD3FC" stroke-width="1.3"/>
+        <path d="M 1015.5 108 H 1022 M 1020 108 V 111" fill="none" stroke="#7DD3FC" stroke-width="1.3" stroke-linecap="round"/>
+        <text x="1028" y="111.5" class="mono" fill="#7DD3FC" font-size="10.8" font-weight="700">Azure RBAC</text>
+      </g>
+
+      <!-- Node 3: Key Vault (Mid-Left) -->
+      <g class="bob-3">
+        <rect x="634" y="187" width="116" height="34" rx="8" fill="#06221F" stroke="#10B981" stroke-width="1.3"/>
+        <rect x="646" y="203" width="10" height="8" rx="1.5" fill="none" stroke="#6EE7B7" stroke-width="1.3"/>
+        <path d="M 648.5 203 V 200 A 2.5 2.5 0 0 1 653.5 200 V 203" fill="none" stroke="#6EE7B7" stroke-width="1.3"/>
+        <text x="664" y="207.5" class="mono" fill="#6EE7B7" font-size="10.8" font-weight="700">Key Vault</text>
+      </g>
+
+      <!-- Node 4: VNet · NSG (Mid-Right) -->
+      <g class="bob-4">
+        <rect x="1030" y="187" width="118" height="34" rx="8" fill="#0A1935" stroke="#3B82F6" stroke-width="1.3"/>
+        <rect x="1042" y="199" width="11" height="10" rx="2" fill="none" stroke="#93C5FD" stroke-width="1.3"/>
+        <line x1="1042" y1="204" x2="1053" y2="204" stroke="#93C5FD" stroke-width="1.1"/>
+        <line x1="1047.5" y1="199" x2="1047.5" y2="209" stroke="#93C5FD" stroke-width="1.1"/>
+        <text x="1060" y="207.5" class="mono" fill="#93C5FD" font-size="10.8" font-weight="700">VNet &#183; NSG</text>
+      </g>
+
+      <!-- Node 5: Azure Policy (Bottom-Left) -->
+      <g class="bob-5">
+        <rect x="662" y="283" width="128" height="34" rx="8" fill="#062224" stroke="#14B8A6" stroke-width="1.3"/>
+        <path d="M 674 295 H 684 V 306 H 674 Z M 676.5 300.5 L 678.5 302.5 L 682 298.5" fill="none" stroke="#5EEAD4" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="692" y="303.5" class="mono" fill="#5EEAD4" font-size="10.8" font-weight="700">Azure Policy</text>
+      </g>
+
+      <!-- Node 6: Terraform (Bottom-Right) -->
+      <g class="bob-6">
+        <rect x="996" y="283" width="118" height="34" rx="8" fill="#171236" stroke="#8B5CF6" stroke-width="1.3"/>
+        <path d="M 1009 294 L 1014 297 V 302 L 1009 299 Z M 1015.5 297.5 L 1020.5 300.5 V 305.5 L 1015.5 302.5 Z M 1015.5 291.5 L 1020.5 294.5 V 299 L 1015.5 296 Z" fill="#C4B5FD"/>
+        <text x="1028" y="303.5" class="mono" fill="#C4B5FD" font-size="10.8" font-weight="700">Terraform</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM TICKER BAND (SEAMLESS MARQUEE, EXACT 1392px PITCH) -->
+  <!-- ========================================================= -->
+  <g clip-path="url(#innerClip)">
+    <rect x="1" y="360" width="1198" height="39" fill="#050E1D" fill-opacity="0.96"/>
+    <line x1="1" y1="360" x2="1199" y2="360" stroke="#1E3A5F" stroke-width="1"/>
+
+    <g class="mono" font-size="11" font-weight="600" letter-spacing="1.5" fill="#94A3B8">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1392 0" dur="30s" repeatCount="indefinite"/>
+      <text id="tickerCopy1" x="20" y="384">AZURE <tspan fill="#38BDF8">&#9670;</tspan> ENTRA ID <tspan fill="#38BDF8">&#9670;</tspan> AZURE RBAC <tspan fill="#38BDF8">&#9670;</tspan> AZURE POLICY <tspan fill="#38BDF8">&#9670;</tspan> KEY VAULT <tspan fill="#38BDF8">&#9670;</tspan> MANAGED IDENTITY <tspan fill="#38BDF8">&#9670;</tspan> VNET / NSG <tspan fill="#38BDF8">&#9670;</tspan> TERRAFORM <tspan fill="#38BDF8">&#9670;</tspan> CHECKOV <tspan fill="#38BDF8">&#9670;</tspan> PYTHON <tspan fill="#38BDF8">&#9670;</tspan> TYPESCRIPT <tspan fill="#38BDF8">&#9670;</tspan> LINUX <tspan fill="#38BDF8">&#9670;</tspan> NGINX <tspan fill="#38BDF8">&#9670;</tspan> GITHUB ACTIONS <tspan fill="#38BDF8">&#9670;</tspan></text>
+      <text id="tickerCopy2" x="1412" y="384">AZURE <tspan fill="#38BDF8">&#9670;</tspan> ENTRA ID <tspan fill="#38BDF8">&#9670;</tspan> AZURE RBAC <tspan fill="#38BDF8">&#9670;</tspan> AZURE POLICY <tspan fill="#38BDF8">&#9670;</tspan> KEY VAULT <tspan fill="#38BDF8">&#9670;</tspan> MANAGED IDENTITY <tspan fill="#38BDF8">&#9670;</tspan> VNET / NSG <tspan fill="#38BDF8">&#9670;</tspan> TERRAFORM <tspan fill="#38BDF8">&#9670;</tspan> CHECKOV <tspan fill="#38BDF8">&#9670;</tspan> PYTHON <tspan fill="#38BDF8">&#9670;</tspan> TYPESCRIPT <tspan fill="#38BDF8">&#9670;</tspan> LINUX <tspan fill="#38BDF8">&#9670;</tspan> NGINX <tspan fill="#38BDF8">&#9670;</tspan> GITHUB ACTIONS <tspan fill="#38BDF8">&#9670;</tspan></text>
+    </g>
+
+    <!-- Soft left & right edge fades -->
+    <rect x="1" y="361" width="54" height="38" fill="url(#tickerFadeL)"/>
+    <rect x="1145" y="361" width="54" height="38" fill="url(#tickerFadeR)"/>
+  </g>
+
+  <!-- Outer Frame Border -->
+  <rect x="1" y="1" width="1198" height="398" rx="15" fill="none" stroke="#1E3A5F" stroke-width="1.3"/>
+</svg>
